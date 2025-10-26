@@ -1,0 +1,210 @@
+
+    .hero {
+      height: 60vh;
+      margin-top: 30px;
+    }
+    .carousel-item img {
+      height: 80vh;
+      width: 100%;
+      display: block;
+      object-fit: cover;
+    }
+
+    .carousel-item::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(0, 0, 0, 0.5);
+    }
+
+    .carousel-caption {
+      position: absolute;
+      bottom: 45%;
+    }
+    .carousel-caption h1 {
+      font-weight: 900;
+      font-size: 2.5rem;
+    }
+    .carousel-caption p {
+      font-weight: 70;
+      font-size: 1.3rem;
+    }
+
+    .card-body{
+      text-align: center;
+    }
+
+    .container{
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .containers{
+      margin: 20px;
+      text-align: center;
+      height: 40vh;
+      padding-top: 50px;
+    }
+
+    body{
+      background-color: antiquewhite;
+      overflow-x: hidden;
+    }
+
+    .card{
+      background-color: brown;
+      color: white;
+    }
+
+    .btu{
+      border: none; 
+      padding: 15px 30px;background-color: brown;border-radius: 40px
+    }
+  
+    .pricing{
+      background-color: brown;
+    }
+
+    .card-body{
+      background-color: antiquewhite;
+      color: black;
+    }
+
+    .card-header{
+      background-color: ;
+      color: black;
+    }
+
+    .w-100{
+      border-color: brown;
+      color: brown;
+      background-color: antiquewhite;
+    }
+
+    footer{
+      background-color: brown;
+      color: white;
+      padding-left: 30px;
+    }
+
+/*.nav{
+  display: flex;
+  gap: 50px;
+  position: relative;
+  top: 20px;
+  left: 30px;
+}
+.nav-item{
+  text-align: center;
+}
+ul{
+  display: flex;
+  list-style-type: none;
+  gap: 30px;
+}
+   a{
+    text-decoration: none;
+    color: black;
+   } 
+
+   .reg{
+    background-color: brown;
+    border: none;
+    padding: 10px 20px;
+   }*/
+
+
+   .text-brown {
+  color: brown;
+}
+
+.btn-brown {
+  background-color: brown;
+  border: none;
+  border-radius: 25px;
+  transition: 0.3s;
+}
+
+.btn-brown:hover {
+  background-color: #8b0000;
+}
+
+
+.navbar .nav-link:hover {
+  color: brown;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+@media (max-width: 768px) {
+  .navbar .btn {
+    display: block;
+    width: 100%;         /* full width buttons */
+    margin-bottom: 8px;  /* space between login and signup */
+  }
+}
+
+
+
+
+
+/*About page style*/
+
+.hero-two{
+    background-image: url(car\ 1\ crop.png);
+    height: 80vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+    justify-content: center;
+    align-content: center;
+}
+
+.hero-content{
+    text-align: center;
+      background: rgba(41, 40, 40, 0.5);
+      padding-top: 50vh;
+      padding-bottom: 20vh;
+      color: white;
+}
+
+.py-5{
+    text-align: center;
+}
+
+.goal{
+    background-color: brown;
+    color: white;
+    padding: 30px;
+}
+
+ 
+
+
+.action-section{
+    background-color: antiquewhite;
+}
+.action{
+    border-radius: 50px;
+    border: solid;
+    padding: 20px;
+    margin: 20px;
+    text-align: center;
+}
+
+.btn{
+    background-color: brown; 
+    border: none;
+    color: white;
+}
+#action{
+    text-decoration: none;
+    color: white;
+}
